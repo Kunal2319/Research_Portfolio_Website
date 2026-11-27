@@ -19,8 +19,8 @@ export const profile = {
 export const about = [
   "I am a Chemical Engineering graduate from IIT Roorkee. I was drawn to Data Science and Artificial Intelligence since my initial college days and learned it through self-study, campus clubs, projects and internships.",
   "My work so far spans research - applying ML to Scientific Data, industry data science - large-scale customer segmentation at American Express and human-in-the-loop evaluation of AI agents at Deccan AI.",
-  "I want to move into NLP research focused on the safe and fair deployment of language models. I am coming to NLP from outside the field, and I want to build my foundations in it alongside research rather than separately from it."
-  // TODO: add 1-2 sentences on WHY Responsible NLP, in your own words and specific to you.
+  " I am curious about Explainability of AI systems and want to move into NLP research focused on the safe and fair deployment of language models while building the foundations I still lack."
+  
 ];
 
 export const stats = [
@@ -123,7 +123,7 @@ export const projects = [
       "Studied how particle shape changes alignment in vibrated beds, and predicted particle orientation from position and aspect ratio.",
     tags: ["Python", "DEM simulation", "Random Forest", "Data pipelines"],
     links: { github: "https://github.com/Kunal2319/Coupling_DEM_and_ML_for_Granular_Systems", 
-        paper: "https://github.com/Kunal2319/Coupling_DEM_and_ML_for_Granular_Systems/blob/main/docs/BTP_Report_Coupling_DEM_and_ML_for_Granular_Systems.pdf", 
+        paper: "https://drive.google.com/file/d/1tbyYHql4StY8-eQLc2v4BRHa-C2gDecd/view?usp=sharing", 
         demo: "" }, 
   },
   {
@@ -133,7 +133,7 @@ export const projects = [
       "Predicted nanoparticle size and shape from synthesis recipes, then found my own initial result did not hold when whole papers were held out.",
     tags: ["Python", "scikit-learn", "Grouped CV", "Dataset curation"],
     links: {github: `${GH}/ML_Nanoparticle_Synthesis`,
-            paper: "https://github.com/Kunal2319/ML_Nanoparticle_Synthesis/blob/main/docs/Mitacs_Globalink_Completion_Certificate.pdf",},
+            paper: "https://drive.google.com/file/d/1eEbN32-hhhEVw3q_QehRXi2IPyd6ztzt/view?usp=sharing",},
   },
   {
     title: "Candy Image Classification",
@@ -143,7 +143,7 @@ export const projects = [
     tags: ["Python", "CNN", "Computer Vision", "Data augmentation"],
     links: { github: "" },
   },
-  // TODO (strongly recommended): add a small NLP / responsible-AI project here. See the checklist below.
+  
 ];
 
 // export const skills = {
